@@ -1,6 +1,6 @@
 Welcome to the webliteracytools wiki!
 
-This wiki is designed as a way to gather input from anyone interested in contributing to compiling a list of resources useful for learning and teaching [web literacy](https://teach.mozilla.org/teach-like-mozilla/web-literacy/). Feel free to contribute (no permission necessary) and/or file an issue or send a pull request to make changes to the README.md file. 
+This wiki is designed as a way to gather input from anyone interested in contributing to compiling a list of resources useful for learning and teaching web literacy (https://teach.mozilla.org/teach-like-mozilla/web-literacy/). Feel free to contribute (no permission necessary) and/or file an issue or send a pull request to make changes to the README.md file. 
 
 The pages are broken down into six categories: lessons, code playgrounds, software, validators, references, & tutorials. The suggested resources may meet the needs of more than one of these areas- duplication is okay. If you aren't sure which area is best for the resource, post it in one area with a comment explaining this- someone else might be able to help you out with their own suggestion.
 
